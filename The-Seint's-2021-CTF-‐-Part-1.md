@@ -60,7 +60,7 @@ Let's see if we can do without the hints... Here's the image:
 
 And `step1.txt` reads:
 
-`The building in the attached picture is in the centre of an European country. Right next to it, a little to the east, there is a bus stop with five buses stopping there. But we will take a 10-minute walk. A couple of friends were supposed to meet in a café/restaurant which is approximately 10-minutes walk away from this bus stop. They were supposed to start walking in a direction set by the road on which the bus stop is and then they would finally find the café. Each of them found the place with the right name, but they didn’t meet. When you find out a reason for that, the name of the café is the answer.`
+> The building in the attached picture is in the centre of an European country. Right next to it, a little to the east, there is a bus stop with five buses stopping there. But we will take a 10-minute walk. A couple of friends were supposed to meet in a café/restaurant which is approximately 10-minutes walk away from this bus stop. They were supposed to start walking in a direction set by the road on which the bus stop is and then they would finally find the café. Each of them found the place with the right name, but they didn’t meet. When you find out a reason for that, the name of the café is the answer.
 
 So now the OSINT begins!
 
