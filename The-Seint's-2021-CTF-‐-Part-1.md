@@ -37,8 +37,9 @@ And as you might guess, you're prompted for a password to extract the ZIP:
 
 ![seint-ctf-2021-01-01](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-01.jpg)
 
-Putting our clue to good use, we create an MD5 hash on the word 'rabbit' and use that as a password, Success, we're in!
-Note: Hashing is case sensitive; the hash of 'rabbit', 'Rabbit', and 'RABBIT' are all different.
+Putting our clue to good use, we create an MD5 hash on the word `rabbit` and use that as a password, Success, we're in!
+
+_Note: Hashing is case sensitive; the hash of 'rabbit', 'Rabbit', and 'RABBIT' are all different._
 
 ---
 
@@ -57,7 +58,7 @@ Let's see if we can do without the hints... Here's the image:
 
 ![seint-ctf-2021-01-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-02.jpg)
 
-And step1.txt reads:
+And `step1.txt` reads:
 
 ``` text
 The building in the attached picture is in the centre of an European country. Right next to it, a little to the east, there is a bus stop with five buses stopping there. But we will take a 10-minute walk. A couple of friends were supposed to meet in a café/restaurant which is approximately 10-minutes walk away from this bus stop. They were supposed to start walking in a direction set by the road on which the bus stop is and then they would finally find the café. Each of them found the place with the right name, but they didn’t meet. When you find out a reason for that, the name of the café is the answer.
@@ -71,15 +72,15 @@ The consensus across the various search sites is that this is a photo of the Axe
 
 'Walking' east from Axel Towers on Vesterbrogade, we do indeed come to a bus stop, that looks like it might be served by five buses:
 
-![seint-ctf-2021-01-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-03.jpg)
+![seint-ctf-2021-01-03](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-03.jpg)
 
 It is now suggested that two people found their way to a café about ten minutes walk away, but although they both arrived at a café 'with the right name' they did not meet. From my experience, Google Maps reckons most of us can walk a mile (1.5km) in 20 minutes, so 10 minutes walk in either direction could be around 800 metres. So I started looking in these areas (roughly):
 
-![seint-ctf-2021-01-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-04.jpg)
+![seint-ctf-2021-01-04](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-04.jpg)
 
 So, here's where a bit of patience come in, but it soon pays off with the answer. After about two cups of (real) coffee while (virtually) looking for two cafés with the same name, we finally get our answer:
 
-![seint-ctf-2021-01-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-05.jpg)
+![seint-ctf-2021-01-05](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-05.jpg)
 
 From @Sector035's quizzes, I've got into the habit of converting everything to lower case before hashing, and The Seint actually confirms he wants us to do this in one of his hints.
 
