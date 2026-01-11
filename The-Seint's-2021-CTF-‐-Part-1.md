@@ -17,6 +17,7 @@ The ability to stay on task is harder than you might think, and takes some pract
 
 > [!WARNING]
 > **Spoilers ahead!** 
+>
 > This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
 ---
@@ -29,6 +30,7 @@ Initially, we have a password-protected ZIP file (_rabbit.zip_), which we're tol
 
 > [!TIP]
 > **File Hygiene**
+>
 > Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
 
 Our first clue, then is:
