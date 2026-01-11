@@ -119,6 +119,6 @@ Hashing that name opens Step 5, which is covered in the next part.
 
 ---
 
-[Next]()
+[Next](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2023-CTF-%E2%80%90-Part-2)
 
 ---
