@@ -16,9 +16,7 @@ So what does it actually take to become adept at OSINT? There are already some g
 The ability to stay on task is harder than you might think, and takes some practice. How many times have you had the experience of looking up something that should take you five minutes at most, then spent hours watching YouTube videos on completely unrelated subjects? It can't just be me, surely.
 
 > [!WARNING]
-> **Spoilers ahead!** 
->
-> This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
+> **SPOILERS AHEAD!** This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
 ---
 
@@ -29,9 +27,7 @@ So what have we got, then?
 Initially, we have a password-protected ZIP file (_rabbit.zip_), which we're told contains an archive of puzzles. The Seint tells us that progression at every stage is by providing an MD5 hash. This is not unusual in OSINT puzzles: each stage of @Sector035's puzzles is completed by sending a correct hash to a specific email address. I like to use [CyberChef](https://gchq.github.io/CyberChef/#recipe=MD5()) for hashing, as it includes lots of other useful conversion tools. 
 
 > [!TIP]
-> **File Hygiene**
->
-> Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
+> **FILE HYGIENE.** Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
 
 Our first clue, then is:
 
