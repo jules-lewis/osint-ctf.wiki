@@ -17,3 +17,16 @@ These are walkthroughs of OSINT CTFs set by [The SEINT](https://bsky.app/profile
 
 - [[Part 1|The Seint's 2023 CTF ‐ Part 1]]
 - [[Part 2|The Seint's 2023 CTF ‐ Part 2]]
+
+#### 2024
+
+- [[Part 1|The Seint's 2024 CTF ‐ Part 1]]
+- [[Part 2|The Seint's 2024 CTF ‐ Part 2]]
+- [[Part 3|The Seint's 2024 CTF ‐ Part 3]]
+- [[Part 4|The Seint's 2024 CTF ‐ Part 4]]
+- [[Part 5|The Seint's 2024 CTF ‐ Part 5]]
+- [[Part 6|The Seint's 2024 CTF ‐ Part 6]]
+- [[Part 7|The Seint's 2024 CTF ‐ Part 7]]
+- [[Part 8|The Seint's 2024 CTF ‐ Part 8]]
+- [[Part 9|The Seint's 2024 CTF ‐ Part 9]]
+
