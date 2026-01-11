@@ -8,6 +8,7 @@ These are walkthroughs of OSINT CTFs set by [The SEINT](https://bsky.app/profile
 
 #### 2021
 
+- [[The Seint's 2021 CTF ‐ Part 1]]
 - [Part 1](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-1)
 - [Part 2](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-2)
 - [Part 3](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-3)
