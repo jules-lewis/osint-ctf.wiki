@@ -16,3 +16,4 @@ These are walkthroughs of OSINT CTFs set by [The SEINT](https://bsky.app/profile
 #### 2023
 
 - [Part 1](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2023-CTF-%E2%80%90-Part-1)
+- [Part 2](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2023-CTF-%E2%80%90-Part-2)

@@ -73,6 +73,6 @@ Thanks again to The Seint for a great little challenge! You should probably book
 
 ---
 
-[Previous]() 
+[Previous](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2023-CTF-%E2%80%90-Part-1) 
 
 ---
