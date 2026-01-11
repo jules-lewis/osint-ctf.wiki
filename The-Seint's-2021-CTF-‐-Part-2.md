@@ -18,10 +18,12 @@ Google to the rescue once more, and we soon end up at a [Wikipedia article](http
 Our clue goes on to tell us we need to find a monument at the spot of the crash, made of three similar elements. Here again, we’re in Google, this time with an image search:
 
 ![seint-ctf-2021-02-01](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-01.jpg)
+<br>&nbsp;
 
 The circled image elements are clearly what the clue is referring to, and thankfully there are a couple of images that are large enough to zoom in on the relevant disc ("_the second and third word_"):
 
 ![seint-ctf-2021-02-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-02.jpg)
+<br>&nbsp;
 
 So we appear to have our answer, "Peggy Sue". However, an important part of OSINT is verification. The internet is full of stories of suspects being misidentified by over-eager amateur sleuths who don’t take the trouble to verify their theories. The SEINT has given us a way to verify the answer (besides simply trying the hash), which is to see if the name is also found "_a pole standing nearby, a little to the right of that monument_".
 
@@ -30,6 +32,7 @@ Sadly (but handily from a research point of view), "Buddy Holly crash site" is a
 Sure enough, we’ve got our confirmation:
 
 ![seint-ctf-2021-02-03](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-03.jpg)
+<br>&nbsp;
 
 And hashing `peggy sue` gets us our password for Step 3!
 
@@ -48,14 +51,17 @@ The word written on the monument from the previous step - Coral - was the same a
 Search 1 got me to **Hawai'iloa**, and "wife of Hawai'iloa" returned **Hualalai**. Searching for `Hualalai resort` was a hit, and Google kindly provided the following map card on page one of the results:
 
 ![seint-ctf-2021-02-04](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-04.jpg)
+<br>&nbsp;
 
 Could we have got lucky? North of the resort is a beach named Kumukea Beach, so let’s see if Google has any images of a sign in Google Maps. Sure enough, we’re soon at the following:
 
 ![seint-ctf-2021-02-05](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-05.jpg)
+<br>&nbsp;
 
 And zooming in on the sign, we find the first animal we’re warned about:
 
 ![seint-ctf-2021-02-06](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-06.jpg)
+<br>&nbsp;
 
 As we all know (_yeah, I looked it up_), the Man-O-War is a jellyfish, whose Latin name is _Physalia Physalis_. So it’s off to CyberChef again, and we have our hash for the next step.
 

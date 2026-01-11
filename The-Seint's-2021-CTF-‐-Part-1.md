@@ -40,6 +40,7 @@ step1 - hint 2.txt
 Let's see if we can do without the hints... Here's the image:
 
 ![seint-ctf-2021-01-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-02.jpg)
+<br>&nbsp;
 
 And `step1.txt` reads:
 
@@ -54,10 +55,12 @@ The consensus across the various search sites is that this is a photo of the Axe
 'Walking' east from Axel Towers on Vesterbrogade, we do indeed come to a bus stop, that looks like it might be served by five buses:
 
 ![seint-ctf-2021-01-03](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-03.jpg)
+<br>&nbsp;
 
 It is now suggested that two people found their way to a café about ten minutes walk away, but although they both arrived at a café 'with the right name' they did not meet. From my experience, Google Maps reckons most of us can walk a mile (1.5km) in 20 minutes, so 10 minutes walk in either direction could be around 800 metres. So I started looking in these areas (roughly):
 
 ![seint-ctf-2021-01-04](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-01-04.jpg)
+<br>&nbsp;
 
 So, here's where a bit of patience come in, but it soon pays off with the answer. After about two cups of (real) coffee while (virtually) looking for two cafés with the same name, we finally get our answer:
 
