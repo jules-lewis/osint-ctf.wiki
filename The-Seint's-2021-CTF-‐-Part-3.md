@@ -1,7 +1,3 @@
-### Intro
-
-This is a walkthrough of an OSINT CTF set by The SEINT in a GitHub repo you can find [here](https://github.com/seintpl/osintquiz). Unless there are any surprises later on, each stage is nested inside a zip archive that is unlocked by solving the previous stage. Each layer is password protected, the password being an MD5 hash of the previous stage's answer.
-
 > [!WARNING]
 > **SPOILERS AHEAD!** This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
@@ -68,5 +64,9 @@ The clue says 'some time ago', so let's start with the oldest one. We can do thi
 <br>&nbsp;
 
 Zooming in shows the full MAC address of these two routers, and hashing the second half of one of them gives us the key to unlock Step 6!
+
+---
+
+[Previous](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-2) | [Next](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-4)
 
 ---
