@@ -46,13 +46,13 @@ What this tells us is that Takahashi Dental Clinic is very consistent with its o
 In `step5.zip` we find the usual, but it must be a difficult puzzle as we've got two hints! Let's try without though. Here's the clues:
 
 > If you found the dental clinic, you also probably found its telephone number. Somewhere near, there is a place with a phone number that differs by 34790. If you find that place, you can notice that some time ago, a Wi-Fi device manufactured by "I-O Data Device" company was spotted there. Are you able to locate where the device was seen? The answer to this step is the second half of the MAC address of that Wi-Fi device (6 characters, in XX:XX:XX format).
-
+>
 > Write the answer in this format: XX:XX:XX using only numbers and small letters, and then make an MD5 hash of it. This will be the password to the next step.
 
 Going back to Takahashi Dental Clinic, the phone number we're interested in is +81337661218. We're not told whether to add or subtract 34790, so let's do both:
 
->  + 34790 = +81337696008
->  - 34790 = +81337626428
+>  /+ 34790 = +81337696008
+>  /- 34790 = +81337626428
 
 Searching both phone numbers in Google Maps itself gives a result on the second number, which points to Iriarai 1st Elementary School, less than 150m away at 35.5842418, 139.7251867.
 
