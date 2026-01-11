@@ -11,7 +11,6 @@ This is a walkthrough of an OSINT CTF set by The SEINT in a GitHub repo you can 
 
 Step 2 only contains a text clue, along with a hint we’ll try not to use.
 
->
 > The name of the place from the previous task is a name of a song by American singer and songwriter. The lyrics mention something that happened several years before the song was released. In the place the lyrics refer to, there is a little structure made of three similar elements. What are the second and third word mentioned on that particular part of the monument, as well as on a pole standing nearby, a little to the right of that monument?
 >
 > The password to the next step is the MD5 hash of the answer (use small letters only and separate the words with a space before making the hash).
@@ -42,11 +41,9 @@ And hashing `peggy sue` gets us our password for Step 3!
 
 Once again, we just have a text file and a hint. Let’s try not to use it.
 
->
 > The word written on the monument from the previous step - Coral - was the same as the name of the organisms that can be found in Hawaii for example. Among these islands there is a luxury resort named after the wife of a mythical Hawaiian fisherman and navigator. In the northern side of that resort there is a part of a beach which has its own name. On that beach, there is a large warning sign with different kinds of Cautions and warnings. What kind of animal is the first caution phrase warning about? What is its Latin scientific name?
 >
 > The password to the next step is the MD5 hash of the answer (use small letters only before making the hash).
->
 
 Once again we’re off to Google. It’s worth breaking down, at least mentally, what the distinct elements are, as searching on the whole paragraph isn’t going to get us anywhere. Here’s how I broke it down, and the order I searched:
 
