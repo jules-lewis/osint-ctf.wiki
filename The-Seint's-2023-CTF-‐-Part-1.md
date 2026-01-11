@@ -5,7 +5,7 @@
 
 ### Step 1 - Yes, some images still have Metadata!
 
-Initially, we have a password-protected ZIP file (_2023.zip_), which we're told contains an archive of puzzles. Progression at every stage is by providing an MD5 hash. We're told that to open the first layer of the puzzle, we need the MD5 hash of the word 'dive'. I like to use [CyberChef](https://gchq.github.io/CyberChef/#recipe=MD5()) for hashing, as it includes lots of other useful conversion tools. 
+Initially, we have a password-protected ZIP file (_2023.zip_), which we're told contains an archive of puzzles. Progression at every stage is by providing an MD5 hash. We're told that to open the first layer of the puzzle, we need the MD5 hash of the word `dive`. I like to use [CyberChef](https://gchq.github.io/CyberChef/#recipe=MD5()) for hashing, as it includes lots of other useful conversion tools. 
 
 > [!TIP]
 > **FILE HYGIENE.** Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
