@@ -1,7 +1,3 @@
-### Intro
-
-This is a walkthrough of an OSINT CTF set by The SEINT in a GitHub repo you can find [here](https://github.com/seintpl/osintquiz). Unless there are any surprises later on, each stage is nested inside a zip archive that is unlocked by solving the previous stage. Each layer is password protected, the password being an MD5 hash of the previous stage’s answer.
-
 > [!WARNING]
 > **SPOILERS AHEAD!** This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
@@ -62,5 +58,9 @@ And zooming in on the sign, we find the first animal we’re warned about:
 ![seint-ctf-2021-02-06](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-02-06.jpg)
 
 As we all know (_yeah, I looked it up_), the Man-O-War is a jellyfish, whose Latin name is _Physalia Physalis_. So it’s off to CyberChef again, and we have our hash for the next step.
+
+---
+
+[Previous](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-1) | [Next](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2021-CTF-%E2%80%90-Part-3)
 
 ---
