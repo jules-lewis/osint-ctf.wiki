@@ -16,6 +16,6 @@ So what does it actually take to become adept at OSINT? There are already some g
 The ability to stay on task is harder than you might think, and takes some practice. How many times have you had the experience of looking up something that should take you five minutes at most, then spent hours watching YouTube videos on completely unrelated subjects? It can't just be me, surely.
 
 > [!WARNING]
-> **Warning - Spoilers ahead!** 
+> **Spoilers ahead!** 
 > This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
