@@ -18,22 +18,26 @@ Step 4 only contains a text clue, along with a hint we'll try not to use.
 The resort referred to in the previous step was called "Hualalai", so I try a search of the first five letters of that in Google Maps. Unfortunately, the nearest Google can get to that is Rock-A-Hula Vintage Clothing in Nagaoka. Eventually though, I found an alternative result on my phone version of the Google Maps app, which I could reproduce on my PC by searching for `huala apartment complex, japan`. This takes us to Tokyo:
 
 ![seint-ctf-2021-03-01](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-03-01.jpg)
+<br>
 
 Using the 'Nearby' option, I was then able to search for 'dental practice', only to find that the nearest is some distance away. Zooming in on the map, however, I found Takahashi Dental Practice right next door to Huala apartment complex; I'm not sure why it doesn't show up in the 'Nearby' results.
 
 Google will display opening hours if it can, and we're shown the current afternoon hours as 2:30-6:30pm.
 
 ![seint-ctf-2021-03-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-03-02.jpg)
+<br>
 
 Unfortunately, The SEINT wants to know what the opening hours were in 2009. Luckily we have a time machine!
 
 First, open the location in Street View, and you will see Google's timeline feature at the bottom of the small menu at the top:
 
 ![seint-ctf-2021-03-03](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-03-03.jpg)
+<br>
 
 From here we can step back in time to December 2009, when there was less scaffolding:
 
 ![seint-ctf-2021-03-04](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-03-04.jpg)
+<br>
 
 What this tells us is that Takahashi Dental Clinic is very consistent with its opening hours over the years – it's still 2:30-6:30, and hashing this gives us the password to Step 5.
 
@@ -61,6 +65,7 @@ As you probably know, it's possible to search for routers on [Wigle.net](https:/
 The clue says 'some time ago', so let's start with the oldest one. We can do this search from the front screen in Wigle. First, start typing 'Iriarai' in the place search at the top left of the map. You will be offered a number of schools; all you need to know here is that ichi is the Japanese for one (i.e. first). The map will show a very zoomed out view, but you can click on 'Zoom to' to bring you closer to the school. You can now type the manufacturer MAC prefix in the BSSID field and click Filter. This very quickly leaves you with two candidates (nicely circled by Wigle):
 
 ![seint-ctf-2021-03-05](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2021-03-05.jpg)
+<br>
 
 Zooming in shows the full MAC address of these two routers, and hashing the second half of one of them gives us the key to unlock Step 6!
 
