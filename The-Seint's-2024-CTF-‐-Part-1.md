@@ -3,14 +3,12 @@
 
 ---
 
-### Step 1 - Yes, some images still have Metadata!
+### Step 1
 
 Initially, we have a password-protected ZIP file (_2024.zip_), which we're told contains an archive of puzzles. Progression at every stage is by providing an MD5 hash. We're told that to open the first layer of the puzzle, we need the MD5 hash of the word `start`. I like to use [CyberChef](https://gchq.github.io/CyberChef/#recipe=MD5()) for hashing, as it includes lots of other useful conversion tools. 
 
 > [!TIP]
 > **FILE HYGIENE.** Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
-
-### Step 1
 
 Assuming you open the first zip file, you have a clue, an image, and a couple of files containing hints. Here’s the first clue:
 
@@ -54,6 +52,7 @@ Copenhagen, like many other airports, has an arrivals checker, but unfortunately
 <br>&nbsp;
 
 There are a couple of cities here that could fit the bill for a flight of under two hours, so in the end I had to settle for a bit of trial and error. It took a few attempts, but I eventually plugged `paris` into CyberChef and unlocked Step 2!
+
 ---
 
 [Next](https://github.com/jules-lewis/osint-ctf/wiki/The-Seint's-2024-CTF-%E2%80%90-Part-2)
