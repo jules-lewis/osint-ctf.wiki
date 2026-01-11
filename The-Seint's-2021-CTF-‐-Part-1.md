@@ -19,3 +19,44 @@ The ability to stay on task is harder than you might think, and takes some pract
 > **Spoilers ahead!** 
 > This should probably go without saying as you're reading a walkthrough, but the rest of this article contains spoilers. If you'd rather have a crack at the puzzles yourself before reading this, you should [check out the repo yourself](https://github.com/seintpl/osintquiz).
 
+---
+
+### Getting to the start line
+
+So what have we got, then?
+
+Initially, we have a password-protected ZIP file (_rabbit.zip_), which we're told contains an archive of puzzles. The Seint tells us that progression at every stage is by providing an MD5 hash. This is not unusual in OSINT puzzles: each stage of @Sector035's puzzles is completed by sending a correct hash to a specific email address. I like to use [CyberChef](https://gchq.github.io/CyberChef/#recipe=MD5()) for hashing, as it includes lots of other useful conversion tools. 
+
+> [!INFO]
+> **File Hygiene**
+> Just be careful with ZIP files downloaded from the internet. Hopefully you don't need telling to virus check archives and their contents. (Not suggesting there's anything wrong with The Seint's files, but it's a good habit to get into.)
+
+Our first clue, then is:
+
+`To start, just use the hash of the word "rabbit" (without quotes) to uncover the first level task.`
+
+And as you might guess, you're prompted for a password to extract the ZIP:
+
+![seint-ctf-2021-01-01](https://github.com/user-attachments/assets/265050af-0eaf-4e42-a7c1-e73447f3f91c)
+
+Putting our clue to good use, we create an MD5 hash on the word 'rabbit' and use that as a password, Success, we're in!
+Note: Hashing is case sensitive; the hash of 'rabbit', 'Rabbit', and 'RABBIT' are all different.
+
+---
+
+### STEP 1 - Photo geolocation and a walk in Google Maps
+
+Unzipping Step 1 gives us five files, including a second ZIP (step2.zip). The remaining files include an image, and some text files:
+
+``` text
+step1.jpg
+step1.text
+step1 - hint.txt
+step1 - hint 2.txt
+```
+
+Let's see if we can do without the hints... Here's the image:
+
+![seint-ctf-2021-01-02](https://github.com/user-attachments/assets/5e478b96-e497-4d74-a91f-a78aca69c6e7)
+
+
