@@ -51,8 +51,8 @@ In `step5.zip` we find the usual, but it must be a difficult puzzle as we've got
 
 Going back to Takahashi Dental Clinic, the phone number we're interested in is +81337661218. We're not told whether to add or subtract 34790, so let's do both:
 
->  /+ 34790 = +81337696008
->  /- 34790 = +81337626428
+>  \+ 34790 = +81337696008
+>  \- 34790 = +81337626428
 
 Searching both phone numbers in Google Maps itself gives a result on the second number, which points to Iriarai 1st Elementary School, less than 150m away at 35.5842418, 139.7251867.
 
