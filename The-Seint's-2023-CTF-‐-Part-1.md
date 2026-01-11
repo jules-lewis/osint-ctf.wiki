@@ -41,7 +41,7 @@ Here's what The SEINT has for us next:
 > So you found the location of the Norwegian town, good. But where to next? 
 > 
 > Let's see, what is this strange code here: `4KDB1677355222`? Is it a database of 4K images? Or a date? Or something else? Where can it lead us?
-
+> 
 > Once you can link this code to a certain place, I will be waiting for you in the nearby café and having the best squares in the world. 
 > 
 > As strange as it may sound, you task is to find out what are my squares made of. To uncover the next step, make a hash of the name of the ingredient, written in lowercase.
@@ -99,9 +99,9 @@ So now I had my date, what about the time?
 
 'Mick and Keith' is a reference to the Rolling Stones, and a search for `rolling stones discography 1997` leads you to the album _Bridges to Babylon_, which only had one single released, _Anybody Seen My Baby_? The lyrics to this include a time in the refrain:
 
-> Close my eyes
-> It's three in the afternoon
-> Then I, I realize
+> Close my eyes <br>
+> It's three in the afternoon <br>
+> Then I, I realize <br>
 > That she's really gone for good
 
 So, now all we need to know is what direction the sun is at 1500hrs on 28th December 2022! Luckily, there is a tool for that, [Suncalc](https://www.suncalc.org/#/34.1341,-118.3212,16/2022.12.28/15:00/1/1)! this site will show you the location of the sun and moon for any date and time, at any location on earth, and following this link will show you how the correct location, date and time:
