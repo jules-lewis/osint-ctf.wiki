@@ -19,8 +19,8 @@ No image on this step, just a text clue:
 Googling `where was the dorunda wrecked?` leads us to the name of the island, and an image of the Dorunda itself:
 
 ![seint-ctf-2024-02-02](https://github.com/jules-lewis/osint-ctf/blob/main/src/img/seint-ctf-2024-02-02.jpg)
+
 _Credit: [Wikimedia Commons](https://commons.wikimedia.org/wiki/File:StateLibQld_1_107236_Dorunda_(ship)_docked_at_Port_Said,_Egypt.jpg)_
-<br>&nbsp;
 
 The image description gives us the location:
 
