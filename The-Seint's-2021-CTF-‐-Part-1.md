@@ -26,7 +26,7 @@ _Note: Hashing is case sensitive; the hash of 'rabbit', 'Rabbit', and 'RABBIT' a
 
 ---
 
-### STEP 1 - Photo geolocation and a walk in Google Maps
+### Step 1 - Photo geolocation and a walk in Google Maps
 
 Unzipping Step 1 gives us five files, including a second ZIP (step2.zip). The remaining files include an image, and some text files:
 
