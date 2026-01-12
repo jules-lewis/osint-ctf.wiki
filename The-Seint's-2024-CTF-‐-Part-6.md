@@ -26,7 +26,7 @@ But before we head off to CyberChef, could we have solved this any other way?
 ### OSINT with AI
 
 > [!NOTE]
-> **Disclaimer.** I wrote this walkthrough in early 2025; AI tools have become vastly more capable since then.
+> I wrote this walkthrough in early 2025; AI tools have become vastly more capable since then.
 
 Completing the puzzle manually involved understanding what was important in the clue The Seint gave us, turning it into a usable search term, then looking through the results for what stood out (parsing, essentially). However, we now have any number of chatbots claiming to be able to process written commands semantically, and output meaningful responses. Let's see if we needed to do any searching at all.
 
