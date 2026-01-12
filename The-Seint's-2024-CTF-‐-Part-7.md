@@ -26,8 +26,8 @@ This got me to Sirceki railway station in Istanbul, where the Orient Express use
 
 Having solved the puzzle, I decide to see how the popular chatbots would get on. In each case, I helped out by removing the first half of the clue, the ‘digression', and including the only valuable information that comes out of understanding the digression. Here's the prompt I came up with:
 
-> _PROMPT_
-> I would like you to solve the following puzzle. Think step by step:
+> _PROMPT_ <br>
+> I would like you to solve the following puzzle. Think step by step: <br>
 > What I wanted to let you know, is that (from the 1890's and) for 94 years, with some small breaks, this city was very important transport wise! After 94 years, it was not a part of this whole adventure anymore. The only thing keeping its memories are the buildings where the adventure used to end. The architect who designed the building was actually sent by the newly formed German empire for study, but he became the man who created this historically important building. 
 
 Here are the responses I got:
@@ -39,13 +39,13 @@ Here are the responses I got:
 | Perplexity | “The building mentioned is likely the Reichstag, designed by Paul Wallot and completed in 1894 … While the Reichstag itself wasn't directly related to the transport system, it symbolizes the period of German unification and modernization that coincided with the development of Berlin's transport infrastructure.” |
 | OpenAI ChatGPT | This description seems to match Helsinki Central Railway Station in Finland … The station was designed by Eliel Saarinen, a Finnish architect who studied abroad and had connections to Germany.” |                                                                                                                      |
 
-Oddly, Claude insisted Haydarpaşa Terminal was the eastern terminus of the Orient Express, but in fact you could only get to it by crossing the Bosphorus from Sirkeci Station.
+Oddly, Claude insisted _Haydarpaşa Terminal_ was the eastern terminus of the Orient Express, but in fact you could only get to it by crossing the Bosphorus from Sirkeci Station.
 
 Thinking about my own reasoning, I tried to improve the prompt by focusing on the word in The Seint's clue that made the difference in identifying the correct railway line: “adventure“. The Orient Express definitely conjures up a sense of adventure, featuring in so much of European culture through the 20th century.
 
 Simply adding the following into each model got them to the correct result:
 
-> _PROMPT_
+> _PROMPT_ <br>
 > This is not correct, but focusing on the word adventure may improve your answer
 
 In **each** case, prompting on that specific word was enough to get to the right answer, which probably explains why there's such a lively industry around prompt engineering!
