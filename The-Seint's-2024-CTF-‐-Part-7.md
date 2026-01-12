@@ -26,10 +26,9 @@ This got me to Sirceki railway station in Istanbul, where the Orient Express use
 
 Having solved the puzzle, I decide to see how the popular chatbots would get on. In each case, I helped out by removing the first half of the clue, the ‘digression', and including the only valuable information that comes out of understanding the digression. Here's the prompt I came up with:
 
-> PROMPT
-> 
+> _PROMPT_
 > I would like you to solve the following puzzle. Think step by step:
-> What I wanted to let you know, is that [[from the 1890's and]] for 94 years, with some small breaks, this city was very important transport wise! After 94 years, it was not a part of this whole adventure anymore. The only thing keeping its memories are the buildings where the adventure used to end. The architect who designed the building was actually sent by the newly formed German empire for study, but he became the man who created this historically important building. 
+> What I wanted to let you know, is that (from the 1890's and) for 94 years, with some small breaks, this city was very important transport wise! After 94 years, it was not a part of this whole adventure anymore. The only thing keeping its memories are the buildings where the adventure used to end. The architect who designed the building was actually sent by the newly formed German empire for study, but he became the man who created this historically important building. 
 
 Here are the responses I got:
 
@@ -46,8 +45,7 @@ Thinking about my own reasoning, I tried to improve the prompt by focusing on th
 
 Simply adding the following into each model got them to the correct result:
 
-> PROMPT
-> 
+> _PROMPT_
 > This is not correct, but focusing on the word adventure may improve your answer
 
 In **each** case, prompting on that specific word was enough to get to the right answer, which probably explains why there's such a lively industry around prompt engineering!
